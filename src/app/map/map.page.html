@@ -1,0 +1,19 @@
+<app-header [headerTitle]="'Map Page'"></app-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">map</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  
+  <div id="map-container">
+
+  </div>
+</ion-content>
+
+<ion-footer>
+  <ion-toolbar style="padding: 7px;">
+    Latitude: {{lat}}<br>Longitude: {{lng}}
+  </ion-toolbar>
+</ion-footer>
